@@ -1,0 +1,36 @@
+{
+  "name": "oasys/config",
+  "description": "Lightweight PHP array config file loader with dot-notation value access",
+  "type": "library",
+  "license": "MIT",
+  "keywords": [
+    "config",
+    "configuration",
+    "array-config",
+    "config-loader",
+    "dot-notation"
+  ],
+  "require": {
+    "php": "^8.2"
+  },
+  "require-dev": {
+    "phpunit/phpunit": "^11.0",
+    "phpdocumentor/phpdocumentor": "^3.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "Oasys\\Config\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "Oasys\\Config\\Tests\\": "tests/"
+    }
+  },
+  "scripts": {
+    "test": "phpunit",
+    "docs": "phpdoc -c phpdoc.xml.dist"
+  },
+  "minimum-stability": "stable",
+  "prefer-stable": true
+}
